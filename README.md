@@ -1,5 +1,5 @@
 # Finding-Your-Future-Why-Investing-in-Affordable-Land-Makes-Smart-Financial-Sense
-In today’s rapidly evolving real estate market, more people are looking beyond traditional homeownership and exploring new opportunities for long-term investment
+In today’s rapidly evolving real estate market, more people are looking beyond traditional homeownership and exploring new opportunities.
 
 Contact us more information :	
 Phone number : 	9810348557
